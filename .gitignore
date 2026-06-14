@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments and editor files
+.venv/
+venv/
+env/
+.env
+.env.*
+.idea/
+.vscode/
+
+# Notebook/editor checkpoints
+.ipynb_checkpoints/
+
+# Generated experiment outputs
+artifacts/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
